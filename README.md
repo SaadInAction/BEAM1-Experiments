@@ -14,7 +14,7 @@ Each folder showcases a specific feature or use case, ranging from basic UI comp
 - Sample login and list view apps
 
 ## Purpose
-The goal of this repository is to provide hands-on examples for students and developers exploring Android fundamentals.  
+The goal of this repository is to provide hands-on examples for students  exploring Android fundamentals.  
 It is not intended as production-ready code, but rather as a learning playground.
 
 ## Notes
